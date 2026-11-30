@@ -80,8 +80,8 @@ class Solution {
            
             int mid=lftts.first().ele;
             
-            long lftlen=(lftts.size())*mid;
-            long ritlen=ritts.size()*mid;
+            long lftlen=(long)lftts.size()*mid;
+            long ritlen=(long)ritts.size()*mid;
 
             long lftans=Math.abs(lftlen-lftsum);
             long ritans=Math.abs(ritlen-ritsum);
