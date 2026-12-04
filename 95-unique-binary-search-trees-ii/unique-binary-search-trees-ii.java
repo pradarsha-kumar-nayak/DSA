@@ -14,6 +14,7 @@
  * }
  */
 class Solution {
+    HashMap<String,List<TreeNode>>hm=new HashMap<>();
     public List<TreeNode> solve(int st,int end){
         if(st > end){
             List<TreeNode>li=new ArrayList<>();
@@ -25,6 +26,12 @@ class Solution {
             List<TreeNode>li=new ArrayList<>();
             li.add(new TreeNode(st));
             return li;
+        }
+
+        String str1=st+"_"+end;
+
+        if(hm.containsKey(str1)){
+            return hm.get(str1);
         }
         
         List<TreeNode>result=new ArrayList<>();
@@ -45,6 +52,9 @@ class Solution {
                 }
             }            
         }
+
+        String str=st+"_"+end;
+        hm.put(str,result);
 
         return result;
     }
