@@ -32,9 +32,9 @@ class Solution {
         int sz=st.size();
 
         for(int i=0;i<sz;i++){
-            sb.insert(0,st.pop());
+            sb.append(st.pop());
         }
 
-        return sb.toString();
+        return sb.reverse().toString();
     }
 }
